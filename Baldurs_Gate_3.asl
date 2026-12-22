@@ -2042,6 +2042,67 @@ state("bg3_dx11", "steam_hotfix_36")
 	string32 ui_state : 0x60266C0, 0x10, 0x20, 0x2D8, 0x688;
 }
 
+//	sometime dec 2026
+//	vulkan
+state("bg3", "gog_hotfix_36_1")
+{
+	byte is_playable : 0x62C9178, 0xA9;
+	string64 level_name : 0x62C9178, 0x183;
+	string64 level_descriptive_name : 0x62C9178, 0x1C4;
+	string32 game_version : 0x62C9178, 0x284;
+	string256 log_message : 0x62C99A0, 0x0, 0x28;
+	float node_x : 0x62C9960, 0x2F0, 0x38, 0x38, 0x10;
+	float node_y : 0x62C9960, 0x2F0, 0x38, 0x38, 0x14;
+	float node_z : 0x62C9960, 0x2F0, 0x38, 0x38, 0x18;
+
+	string32 ui_state : 0x62C6268, 0x10, 0x20, 0x2D8, 0x688;
+}
+
+//	directx 11
+state("bg3_dx11", "gog_hotfix_36_1")
+{
+	byte is_playable : 0x603F9C0, 0xA9;
+	string64 level_name : 0x603F9C0, 0x183;
+	string64 level_descriptive_name : 0x603F9C0, 0x1C4;
+	string32 game_version : 0x603F9C0, 0x284;
+	string256 log_message : 0x60401C0, 0x0, 0x28;
+	float node_x : 0x6040178, 0x2F0, 0x38, 0x38, 0x10;
+	float node_y : 0x6040178, 0x2F0, 0x38, 0x38, 0x14;
+	float node_z : 0x6040178, 0x2F0, 0x38, 0x38, 0x18;
+
+	string32 ui_state : 0x603CAD8, 0x10, 0x20, 0x2D8, 0x688;
+}
+
+//	vulkan
+state("bg3", "steam_hotfix_36_1")
+{
+	byte is_playable : 0x62D51A8, 0xA9;
+	string64 level_name : 0x62D51A8, 0x183;
+	string64 level_descriptive_name : 0x62D51A8, 0x1C4;
+	string32 game_version : 0x62D51A8, 0x284;
+	string256 log_message : 0x62D59D0, 0x0, 0x28;
+	float node_x : 0x62D5990, 0x2F0, 0x38, 0x38, 0x10;
+	float node_y : 0x62D5990, 0x2F0, 0x38, 0x38, 0x14;
+	float node_z : 0x62D5990, 0x2F0, 0x38, 0x38, 0x18;
+
+	string32 ui_state : 0x62D2290, 0x10, 0x20, 0x2D8, 0x688;
+}
+
+//	directx 11
+state("bg3_dx11", "steam_hotfix_36_1")
+{
+	byte is_playable : 0x604BA30, 0xA9;
+	string64 level_name : 0x604BA30, 0x183;
+	string64 level_descriptive_name : 0x604BA30, 0x1C4;
+	string32 game_version : 0x604BA30, 0x284;
+	string256 log_message : 0x604C228, 0x0, 0x28;
+	float node_x : 0x604C1E0, 0x2F0, 0x38, 0x38, 0x10;
+	float node_y : 0x604C1E0, 0x2F0, 0x38, 0x38, 0x14;
+	float node_z : 0x604C1E0, 0x2F0, 0x38, 0x38, 0x18;
+
+	string32 ui_state : 0x6048B40, 0x10, 0x20, 0x2D8, 0x688;
+}
+
 state("bg3", "unsupported")
 {
 }
@@ -2314,6 +2375,7 @@ bg3_dx11.exe+3BEA4CB - 0F11 85 B0050000      - movups [rbp+000005B0],xmm0
 		{ "4.1.1.6995620", "gog_hotfix_35" },
 		{ "4.1.1.7151330", "gog_hotfix_35_1" },
 		{ "4.1.1.7209685", "gog_hotfix_36" },
+		{ "4.1.1.7854485", "gog_hotfix_36_1" },
 	};
 
 	Dictionary<String, String> steam_version_map = new Dictionary<String, String>()
@@ -2352,6 +2414,7 @@ bg3_dx11.exe+3BEA4CB - 0F11 85 B0050000      - movups [rbp+000005B0],xmm0
 		{ "4.1.1.6995620", "steam_hotfix_35" },
 		{ "4.1.1.7151330", "steam_hotfix_35_1" },
 		{ "4.1.1.7209685", "steam_hotfix_36" },
+		{ "4.1.1.7854485", "steam_hotfix_36_1" },
 	};
 	
 	vars.is_using_ui_state = false;
